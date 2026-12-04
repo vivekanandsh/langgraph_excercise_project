@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .vscode/
 LANGGRAPH_TEACHING_GUIDE.md
+
+.env
+.venv/
